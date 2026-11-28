@@ -1,10 +1,9 @@
 {
  "commune": "Paris",
  "departement": "26",
- "maj": "2026-11-28T03:28:48Z",
+ "maj": "2026-11-28T03:29:21Z",
  "source": "classeur des relevés de Paris",
- "referentiel": [],
- "aVerifier": [
+ "referentiel": [
   {
    "site": "PARS-01",
    "nom": "Rue Mademoiselle",
@@ -30254,5 +30253,6 @@
    "nbUnites": 2
   }
  ],
+ "aVerifier": [],
  "observations": []
 }
