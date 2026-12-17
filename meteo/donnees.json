@@ -1,7 +1,7 @@
 {
  "commune": "Paris",
  "departement": "26",
- "maj": "2026-11-28T03:29:21Z",
+ "maj": "2026-12-17T19:49:05Z",
  "source": "classeur des relevés de Paris",
  "referentiel": [
   {
@@ -30251,6 +30251,46 @@
    "lon": 2.373991,
    "flux": "carton",
    "nbUnites": 2
+  },
+  {
+   "site": "PARS-1579",
+   "nom": "Test",
+   "lat": 45.244432,
+   "lon": 4.844282,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "PARS-1579",
+   "nom": "Test",
+   "lat": 45.244432,
+   "lon": 4.844282,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "PARS-1579",
+   "nom": "Test",
+   "lat": 45.244432,
+   "lon": 4.844282,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "PARS-1579",
+   "nom": "Test",
+   "lat": 45.244432,
+   "lon": 4.844282,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "PARS-1579",
+   "nom": "Test",
+   "lat": 45.244432,
+   "lon": 4.844282,
+   "flux": "emballages",
+   "nbUnites": 1
   }
  ],
  "aVerifier": [],
